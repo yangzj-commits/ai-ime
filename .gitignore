@@ -1,0 +1,18 @@
+# 数据库（含个人打字记录，不应上传）
+*.db
+*.db-wal
+*.db-shm
+*.bak
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 日志
+*.log
+uia_verify_log.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
